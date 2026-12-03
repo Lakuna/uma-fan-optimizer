@@ -30,6 +30,7 @@ for (const years of [
 							value.half === half
 					)
 					.sort((a, b) => a.id - b.id)
+					.sort((a, b) => b.distance - a.distance)
 					.sort((a, b) => (b.fans[0] ?? 0) - (a.fans[0] ?? 0))[0]
 			);
 		}

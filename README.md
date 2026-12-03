@@ -10,17 +10,17 @@ As of 12/3/2026, the optimal fan farming schedule for independent training is as
 <summary>Agenda</summary>
 
 - Run in the Hakodate Junior Stakes
-- Run in the Dahlia Sho
+- Run in the Cosmos Sho
 - Run in the Niigata Junior Stakes
 - Run in the Sapporo Junior Stakes
-- Skip the Kikyo Stakes
+- Skip the Fuyo Stakes
 - Run in the Saudi Arabia Royal Cup
 - Run in the Artemis Stakes
-- Run in the Keio Hai Junior Stakes
-- Skip the Tokyo Sports Hai Junior Stakes
+- Run in the Daily Hai Junior Stakes
+- Skip the Kyoto Junior Stakes
 - Run in the Asahi Hai Futurity Stakes
 - Run in the Hopeful Stakes
-- Run in the Shinzan Kinen
+- Run in the Keisei Hai
 - Run in the Wakagoma Stakes
 - Run in the Kisaragi Sho
 - Skip the Sumire Stakes
@@ -38,7 +38,7 @@ As of 12/3/2026, the optimal fan farming schedule for independent training is as
 - Run in the Sapporo Kinen
 - Run in the Centaur Stakes
 - Run in the Sprinters Stakes
-- Skip the Mainichi Okan
+- Skip the Kyoto Daishoten
 - Run in the Tenno Sho (Autumn)
 - Run in the Queen Elizabeth II Cup
 - Run in the Japan Cup
@@ -62,7 +62,7 @@ As of 12/3/2026, the optimal fan farming schedule for independent training is as
 - Run in the Sapporo Kinen
 - Run in the Centaur Stakes
 - Run in the Sprinters Stakes
-- Skip the Mainichi Okan
+- Skip the Kyoto Daishoten
 - Run in the Tenno Sho (Autumn)
 - Run in the Queen Elizabeth II Cup
 - Run in the Japan Cup

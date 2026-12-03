@@ -1,0 +1,50 @@
+{
+	"author": {
+		"email": "travis@lakuna.pw",
+		"name": "Travis Martin",
+		"url": "https://www.lakuna.pw/"
+	},
+	"bugs": {
+		"email": "travis@lakuna.pw",
+		"url": "https://github.com/Lakuna/uma-fan-optimizer/issues"
+	},
+	"description": "Umamusume fan optimizer script.",
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@types/node": "^26.6.11",
+		"eslint": "^10.16.0",
+		"eslint-config-prettier": "^10.1.9",
+		"eslint-plugin-perfectionist": "^5.14.0",
+		"eslint-plugin-prettier": "^5.5.7",
+		"eslint-plugin-tsdoc": "^0.5.4",
+		"globals": "^17.15.0",
+		"prettier": "^3.10.1",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.74.0"
+	},
+	"files": [
+		"dist",
+		"src"
+	],
+	"funding": {
+		"type": "individual",
+		"url": "https://github.com/sponsors/Lakuna"
+	},
+	"license": "MIT",
+	"main": "./dist/index.js",
+	"name": "@lakuna/uma-fan-optimizer",
+	"private": true,
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Lakuna/uma-fan-optimizer.git"
+	},
+	"scripts": {
+		"build": "tsc",
+		"fix": "eslint --fix",
+		"lint": "eslint"
+	},
+	"sideEffects": false,
+	"type": "module",
+	"typings": "./dist/index.d.ts",
+	"version": "1.0.0"
+}

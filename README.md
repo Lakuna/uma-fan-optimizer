@@ -71,4 +71,4 @@ As of 12/3/2026, the optimal fan farming schedule for independent training is as
 
 </details>
 
-The expected base fan yield is 462780. The optimal schedule does not change if the sprint aptitude drops to B (although the expected fan yield drops to 460638). Perfect aptitudes aside from sprint B can be achieved with Maruzensky.
+The expected base fan yield is 462780. Perfect aptitudes can be attained with Oguri Cap using 10-12 sprint sparks, 1-3 dirt sparks, and 1-3 long sparks.
